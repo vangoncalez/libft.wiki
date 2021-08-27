@@ -35,7 +35,9 @@ E ao executar nossos testes devemos obter a saída abaixo, onde a segunda string
 <br>
 <br>
 <br>
+
 ### Código comentado
+
 <br>
 Como o objetivo final desse projeto é fazer uma biblioteca, todos os arquivos terão o include da libft.h. Informações sobre a criação da biblioteca está detalhada no wiki do arquivo libft.h. <br>
 
