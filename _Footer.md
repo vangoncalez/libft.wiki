@@ -1,3 +1,5 @@
 
 ***
-Este wiki foi elaborado por Vanessa Gonçalez <vanessagoncalez@hotmail.com>
+Este wiki foi elaborado por Vanessa Gonçalez
+<br>
+<vanessagoncalez@hotmail.com>
