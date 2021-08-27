@@ -1,3 +1,5 @@
+Esta documentação é parte do projeto 001_LIBFT da formação para Software Engineering da 42SP. 
+
 # Makefile
 ## Criação do Makefile
 1. O que é e para que serve?
