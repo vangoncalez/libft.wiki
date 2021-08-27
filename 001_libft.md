@@ -1,8 +1,11 @@
 Esta documentação é parte do projeto 001_LIBFT da formação Software Engineering da 42SP. 
 
-### Makefile
+| Arquivos | 
+| -------| 
+| [Makefile](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_Makefile) | 
+| [ft_atoi](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ftatoi) | 
 
-# ft_atoi
+
 ## Sobre a função 
 A função atoi faz parte da  
 Protótipo | int	ft_atoi(char *str)
