@@ -3,7 +3,7 @@ Esta documentação é parte do projeto 001_LIBFT da formação Software Enginee
 | Arquivos | 
 | -------| 
 | [Makefile](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_Makefile) | 
-| [ft_atoi](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ftatoi) | 
+| [ft_atoi](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_atoi) | 
 
 
 ## Sobre a função 
