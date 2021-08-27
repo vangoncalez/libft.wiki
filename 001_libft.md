@@ -1,11 +1,17 @@
-Esta documentação é parte do projeto 001_LIBFT da formação Software Engineering da 42SP. 
+Esta documentação é parte do projeto 001_LIBFT da formação Software Engineering da 42SP.
 
+O projeto libft consiste em fazer uma biblioteca de funções que poderá ser utilizada em outros projetos futuros. Para isso, indica-se que se inicie pela criação do arquivo Makefile e libft.h
+
+### Parte 0
+| Arquivos | 
+| -------|
+| [Makefile](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_Makefile) | 
+| [libft.h](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_libft.h) | 
 
 ### Parte 1
 
 | Arquivos | 
 | -------| 
-| [Makefile](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_Makefile) | 
 | [ft_atoi](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_atoi) |
 | [ft_bzero](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_bzero) |
 | [ft_calloc](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_calloc) |
