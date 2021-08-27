@@ -1,4 +1,4 @@
-Esta documentação é parte do projeto 001_LIBFT da formação para Software Engineering da 42SP. 
+Esta documentação é parte do projeto 001_LIBFT da formação Software Engineering da 42SP. 
 
 # Makefile
 ## Criação do Makefile
