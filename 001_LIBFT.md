@@ -114,14 +114,16 @@ O alvo .PHONY serve para indicar os chamados alvos falsos. O phony é usado, se 
 
 
 # ft_atoi
-
+## Sobre a função 
+A função atoi faz parte da  
 Protótipo | int	ft_atoi(char *str)
 :------------ | :-------------
 Descrição | A função ft_atoi converte uma string em um número inteiro (tipo int).
 
+## Testes & Gestão de erros 
 
-
-
+## Código comentado
+ 
 # ft_bzero.c<br>
 # ft_calloc.c<br>
 # ft_isalnum.c<br>
