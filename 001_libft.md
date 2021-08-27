@@ -47,7 +47,7 @@ O projeto libft consiste em fazer uma biblioteca de funções que poderá ser ut
 | [ft_putnbr_fd](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_putnbr_fd) |
 | [ft_putstr_fd](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_putstr_fd) |
 | [ft_split](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_split) |
-| [ft_striteri](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_striteri) |
+| [ft_striteri](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_striteri) |
 | [ft_strjoin](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_strjoin) |
 | [ft_strmapi](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_strmapi) |
 | [ft_strtrim](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_strtrim) |
