@@ -1,5 +1,4 @@
-# Makefile
-## Criação do Makefile
+# Criação do Makefile
 1. O que é e para que serve?
 
     Um makefile é um arquivo especial, contendo comandos shell que informam ao sistema o que você deseja executar. Na maioria das vezes são comandos para compilar, recompilar, criar ou apagar arquivos, automatizando algumas tarefas. O arquivo Makefile não possui extensão, devendo ser nomeado apenas como *Makefile*. O arquivo é lido por um utilitário chamado Make.
@@ -44,7 +43,7 @@
 
         ${NOME_DA_VARIAVEL}
 
-## Explicação detalhada do Makefile da Libft
+# Explicação detalhada do Makefile da Libft
 Defini uma variável chamada NAME, cujo valor é nome do arquivo compilado da biblioteca:
 
     NAME	= libft.a
