@@ -34,7 +34,6 @@ E ao executar nossos testes devemos obter a saída abaixo, onde a segunda string
 
 <br>
 <br>
-<br>
 
 ### Código comentado
 
