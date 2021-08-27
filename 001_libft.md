@@ -41,29 +41,29 @@ O projeto libft consiste em fazer uma biblioteca de funções que poderá ser ut
 
 | Arquivos | 
 | -------| 
-| [ft_itoa](.) |
-| [ft_putchar_fd](.) |
-| [ft_putendl_fd](.) |
-| [ft_putnbr_fd](.) |
-| [ft_putstr_fd](.) |
-| [ft_split](.) |
-| [ft_striteri](.) |
-| [ft_strjoin](.) |
-| [ft_strmapi](.) |
-| [ft_strtrim](.) |
-| [ft_substr](.) |
+| [ft_itoa](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_itoa) |
+| [ft_putchar_fd](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_putchar_fd) |
+| [ft_putendl_fd](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_putendl_fd) |
+| [ft_putnbr_fd](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_putnbr_fd) |
+| [ft_putstr_fd](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_putstr_fd) |
+| [ft_split](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_split) |
+| [ft_striteri](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_striteri) |
+| [ft_strjoin](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_strjoin) |
+| [ft_strmapi](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_strmapi) |
+| [ft_strtrim](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_strtrim) |
+| [ft_substr](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_substr) |
 <br>
 
 ### Bonus
 
 | Arquivos | 
 | -------| 
-| [ft_lstnew](.) |
-| [ft_lstadd_front](.) |
-| [ft_lstsize](.) |
-| [ft_lstlast](.) |
-| [ft_lstadd_back](.) |
-| [ft_lstdelone](.) |
-| [ft_lstclear](.) |
-| [ft_lstiter](.) |
-| [ft_lstmap](.) |<br>
+| [ft_lstnew](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_lstnew) |
+| [ft_lstadd_front](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_lstadd_front) |
+| [ft_lstsize](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_lstsize) |
+| [ft_lstlast](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_lstlast) |
+| [ft_lstadd_back](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_lstadd_back) |
+| [ft_lstdelone](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_lstdelone) |
+| [ft_lstclear](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_lstclear) |
+| [ft_lstiter](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_lstiter) |
+| [ft_lstmap](https://github.com/vangoncalez/42sp_formacao/wiki/001_libft_ft_lstmap) |<br>
