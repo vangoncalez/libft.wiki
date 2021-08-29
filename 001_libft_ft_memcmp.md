@@ -1,27 +1,10 @@
 ## ft_memcmp
-em desenvolvimento
 
 <br>
 
 Função | ft_memcmp
 :------------ | :-------------
-Protótipo | ...
-Parâmetros | ...
-Retorno | ...
-Descrição | ...
-
-<br>
-
-### Testes & Gestão de erros 
-<br>
-
-&nbsp; | Entrada | Saída Esperada
-:----------- | :------------ | :-------------
-1 | ... | ...
-
-<br>
-<br>
-<br>
-### Código comentado
-<br>
-em desenvolvimento
+Descrição | A função ft_memcmp compara os primeiros n bytes da área de memória str1 e da área de memória str2.
+Protótipo | int memcmp(const void *str1, const void *str2, size_t n)
+Parâmetros | str1: Ponteiro 1<br>str2: ponteiro 2<br>n: número de bytes para comparar
+Retorno | < 0 se str1 é menor que str2<br> > 0 se str1 é maior que str2<br>= 0 se são iguais
