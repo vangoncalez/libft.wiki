@@ -1,14 +1,14 @@
 ## ft_isascii
-em desenvolvimento
 
 <br>
 
 Função | ft_isascii
 :------------ | :-------------
-Protótipo | ...
-Parâmetros | ...
-Retorno | ...
-Descrição | ...
+Descrição | A função isascii () testa se um determinado caractere, pode ser representado como um caractere ASCII.
+Protótipo | int	ft_isascii(int c);
+Parâmetros | c: é o caracter a ser verificado.
+Retorno | Retorna um valor diferente de zero se for um caractere ASCII e zero se não for.
+
 
 <br>
 
@@ -18,10 +18,3 @@ Descrição | ...
 &nbsp; | Entrada | Saída Esperada
 :----------- | :------------ | :-------------
 1 | ... | ...
-
-<br>
-<br>
-<br>
-### Código comentado
-<br>
-em desenvolvimento
