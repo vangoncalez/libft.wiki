@@ -5,23 +5,7 @@ em desenvolvimento
 
 Função | ft_isdigit
 :------------ | :-------------
-Protótipo | ...
-Parâmetros | ...
-Retorno | ...
-Descrição | ...
-
-<br>
-
-### Testes & Gestão de erros 
-<br>
-
-&nbsp; | Entrada | Saída Esperada
-:----------- | :------------ | :-------------
-1 | ... | ...
-
-<br>
-<br>
-<br>
-### Código comentado
-<br>
-em desenvolvimento
+Descrição | A função ft_isdigit verifica se o caractere passado é um caractere de dígito decimal.
+Protótipo | int	ft_isdigit(int c)
+Parâmetros | c: caractere para ser verificado.
+Retorno | Retorna um valor diferente de zero se c for um dígito, caso contrário, retorna 0.
