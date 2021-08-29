@@ -1,27 +1,10 @@
 ## ft_memcpy
-em desenvolvimento
 
 <br>
 
 Função | ft_memcpy
 :------------ | :-------------
-Protótipo | ...
-Parâmetros | ...
-Retorno | ...
-Descrição | ...
-
-<br>
-
-### Testes & Gestão de erros 
-<br>
-
-&nbsp; | Entrada | Saída Esperada
-:----------- | :------------ | :-------------
-1 | ... | ...
-
-<br>
-<br>
-<br>
-### Código comentado
-<br>
-em desenvolvimento
+Descrição | A função ft_memcpy copia n caracteres da área de memória src para a área de memória dest.
+Protótipo | void *memcpy(void *dest, const void * src, size_t n)
+Parâmetros | *dest: ponteiro destino<br>*src: ponteiro fonte<br>n: quantidade de caracteres a ser copiado. 
+Retorno | Esta função retorna um ponteiro para o destino.
