@@ -1,27 +1,11 @@
 ## ft_memset
-em desenvolvimento
 
 <br>
 
 Função | ft_memset
 :------------ | :-------------
-Protótipo | ...
-Parâmetros | ...
-Retorno | ...
-Descrição | ...
+Descrição | A função ft_memset copia o caractere c (um caracter sem sinal) para os primeiros n caracteres da string apontada pelo argumento str.
+Protótipo | void	*ft_memset(void *str, int c, size_t n)
+Parâmetros | *str: ponteiro da área de memória onde se quer copiar<br>c: caractere a ser copiado<br>n: quantidade de caracteres que serão copiados.
+Retorno | Esta função retorna um ponteiro para a área da memória str.
 
-<br>
-
-### Testes & Gestão de erros 
-<br>
-
-&nbsp; | Entrada | Saída Esperada
-:----------- | :------------ | :-------------
-1 | ... | ...
-
-<br>
-<br>
-<br>
-### Código comentado
-<br>
-em desenvolvimento
