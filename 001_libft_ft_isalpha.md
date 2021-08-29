@@ -11,10 +11,3 @@ Retorno | Retorna um valor diferente de zero se for um caractere alfabético e z
 
 
 <br>
-
-### Testes & Gestão de erros 
-<br>
-
-&nbsp; | Entrada | Saída Esperada
-:----------- | :------------ | :-------------
-1 | ... | ...
