@@ -4,10 +4,11 @@
 
 Função | ft_atoi
 :------------ | :-------------
+Descrição | A função ft_atoi converte uma string em um número inteiro (tipo int).
 Protótipo | int   ft_atoi(char *str)
 Parâmetros | **str** é string (tipo char) que contém o número
 Retorno | Retorna o número do tipo inteiro
-Descrição | A função ft_atoi converte uma string em um número inteiro (tipo int).
+
 
 <br>
 
