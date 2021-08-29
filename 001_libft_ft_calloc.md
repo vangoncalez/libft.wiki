@@ -1,7 +1,5 @@
 ## ft_calloc
 
-A função calloc aloca um bloco de memória para uma matriz de elementos (quantidade recebida em **num**). Cada um dos elementos terão o tamanho recebido em size. Todos os bits serão preenchidos com zero.
-
 <br>
 
 Função | ft_calloc
