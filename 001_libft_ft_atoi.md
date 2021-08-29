@@ -1,5 +1,7 @@
 ## ft_atoi
 
+<br>
+
 Função | ft_atoi
 :------------ | :-------------
 Protótipo | int   ft_atoi(char *str)
