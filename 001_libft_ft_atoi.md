@@ -1,7 +1,4 @@
 ## ft_atoi
-Trata-se de uma função para converter string em números inteiros. A função ft_atoi do projeto Libft é uma reprodução da função original atoi que faz parte da biblioteca stdlib.h.
-
-<br>
 
 Função | ft_atoi
 :------------ | :-------------
