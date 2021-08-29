@@ -1,27 +1,11 @@
 ## ft_isprint
-em desenvolvimento
 
 <br>
 
 Função | ft_isprint
 :------------ | :-------------
-Protótipo | ...
-Parâmetros | ...
-Retorno | ...
-Descrição | ...
+Descrição | A função ft_isprint (int c) verifica se o caractere passado pode ser impresso. 
+Protótipo | int	ft_isprint(int c)
+Parâmetros | c: caractere a ser verificado
+Retorno | Esta função retorna um valor diferente de zero se for um caractere imprimível, e zero se não for um caractere imprimível.
 
-<br>
-
-### Testes & Gestão de erros 
-<br>
-
-&nbsp; | Entrada | Saída Esperada
-:----------- | :------------ | :-------------
-1 | ... | ...
-
-<br>
-<br>
-<br>
-### Código comentado
-<br>
-em desenvolvimento
