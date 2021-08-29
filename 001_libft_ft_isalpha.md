@@ -1,14 +1,14 @@
 ## ft_isalpha
-em desenvolvimento
 
 <br>
 
 Função | ft_isalpha
 :------------ | :-------------
-Protótipo | ...
-Parâmetros | ...
-Retorno | ...
-Descrição | ...
+Descrição | A função ft_isalpha verifica se o caractere passado é alfabético.
+Protótipo | int	ft_isalpha(int c);
+Parâmetros | c: é o caracter a ser verificado.
+Retorno | Retorna um valor diferente de zero se for um caractere alfabéticoe zero se não for.
+
 
 <br>
 
@@ -18,10 +18,3 @@ Descrição | ...
 &nbsp; | Entrada | Saída Esperada
 :----------- | :------------ | :-------------
 1 | ... | ...
-
-<br>
-<br>
-<br>
-### Código comentado
-<br>
-em desenvolvimento
