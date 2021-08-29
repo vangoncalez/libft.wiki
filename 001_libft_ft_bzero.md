@@ -5,7 +5,7 @@
 Função | ft_bzero
 :------------ | :-------------
 Descrição | A função ft_bzero preenche a quantidade de bytes passadas por parâmetro a partir de um ponteiro também indicado por parâmetro.
-Protótipo | void    bzero(void *s, size_t n);
+Protótipo | void	ft_bzero(void *str, size_t n )
 Parâmetros | s é um pointeiro (tipo void) que contém o endereço de memória que marca o início de onde se quer apagar os dados<br>n é a quantidade de bytes que serão apagados.
 Retorno | -
 
