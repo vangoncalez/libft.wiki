@@ -5,10 +5,11 @@ em desenvolvimento
 
 Função | ft_isalnum
 :------------ | :-------------
-Protótipo | ...
-Parâmetros | ...
-Retorno | ...
-Descrição | ...
+Descrição | A função isalnum (int c) verifica se o caractere passado é alfanumérico.
+Protótipo | int	ft_isalnum(int c)
+Parâmetros | c: caractere a ser verificado
+Retorno | Retorna um valor diferente de zero se for um caractere alfanumérico e zero se não for.
+
 
 <br>
 
@@ -18,10 +19,3 @@ Descrição | ...
 &nbsp; | Entrada | Saída Esperada
 :----------- | :------------ | :-------------
 1 | ... | ...
-
-<br>
-<br>
-<br>
-### Código comentado
-<br>
-em desenvolvimento
