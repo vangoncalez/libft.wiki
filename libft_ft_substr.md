@@ -1,5 +1,4 @@
 ## ft_substr
-em desenvolvimento
 
 <br>
 
